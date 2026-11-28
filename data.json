@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:44:32.139Z",
+  "updatedAt": "2026-11-28T17:31:04.700Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:DevZoneGD/4045",
+      "title": "Вакансия: 3D Моделлер (Clothes)",
+      "company": "devzonegd",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/DevZoneGD/4045",
+      "updated": "2026-11-28T12:01:44+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:gamedevjob/5132",
       "title": "# 3D Artist / 3D Generalist (Middle+ / Senior)",
@@ -124,17 +135,6 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/rabota_v_gamedeve/10349",
       "updated": "2026-11-24T10:00:43+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:DevZoneGD/4021",
-      "title": "3D-художник Roblox · Indigo VC · Remote",
-      "company": "devzonegd",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/DevZoneGD/4021",
-      "updated": "2026-11-23T14:03:57+00:00",
       "hints": [
         "Упоминается удалённая работа"
       ]
@@ -598,6 +598,7 @@
     "telegram:rabota_v_gamedeve/10356",
     "telegram:devjobs/12662",
     "telegram:cgfreelance/20999",
-    "telegram:gamedevjob/5132"
+    "telegram:gamedevjob/5132",
+    "telegram:DevZoneGD/4045"
   ]
 }
