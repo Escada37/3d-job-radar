@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:23:03.859Z",
+  "updatedAt": "2026-11-29T17:48:31.254Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,15 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:works_gamedev/9641",
+      "title": "Ищу 3D-моделлера (Hard Surface / GameDev / WebGL) на поток проектов по технике",
+      "company": "works_gamedev",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/works_gamedev/9641",
+      "updated": "2026-11-29T12:33:46+00:00",
+      "hints": []
+    },
     {
       "id": "telegram:DevZoneGD/4045",
       "title": "Вакансия: 3D Моделлер (Clothes)",
@@ -599,6 +608,7 @@
     "telegram:devjobs/12662",
     "telegram:cgfreelance/20999",
     "telegram:gamedevjob/5132",
-    "telegram:DevZoneGD/4045"
+    "telegram:DevZoneGD/4045",
+    "telegram:works_gamedev/9641"
   ]
 }
