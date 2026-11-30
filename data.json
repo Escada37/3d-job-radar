@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:15:45.726Z",
+  "updatedAt": "2026-11-30T22:30:23.412Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,18 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:DevZoneGD/4062",
+      "title": "# 3D Artist / 3D Generalist (Middle+ / Senior)",
+      "company": "devzonegd",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/DevZoneGD/4062",
+      "updated": "2026-11-30T12:03:49+00:00",
+      "hints": [
+        "Стилизация",
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:works_gamedev/9641",
       "title": "Ищу 3D-моделлера (Hard Surface / GameDev / WebGL) на поток проектов по технике",
@@ -124,26 +136,6 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/cgfreelance/20989",
       "updated": "2026-11-25T15:51:14+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:GameDev_and_Tech_vacancy/2506",
-      "title": "Студия Limbheim - https://limbheim.com/ ищет опытного 3D-аниматора для работы над анимацией боевых сцен и движений персонажей.",
-      "company": "gamedev_and_tech_vacancy",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/GameDev_and_Tech_vacancy/2506",
-      "updated": "2026-11-25T07:48:33+00:00",
-      "hints": []
-    },
-    {
-      "id": "telegram:rabota_v_gamedeve/10349",
-      "title": "Вакансия: 3D Моделлер (Clothes)",
-      "company": "rabota_v_gamedeve",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/rabota_v_gamedeve/10349",
-      "updated": "2026-11-24T10:00:43+00:00",
       "hints": [
         "Упоминается удалённая работа"
       ]
@@ -609,6 +601,7 @@
     "telegram:cgfreelance/20999",
     "telegram:gamedevjob/5132",
     "telegram:DevZoneGD/4045",
-    "telegram:works_gamedev/9641"
+    "telegram:works_gamedev/9641",
+    "telegram:DevZoneGD/4062"
   ]
 }
