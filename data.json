@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:30:23.412Z",
+  "updatedAt": "2026-12-01T16:02:14.293Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -33,6 +33,17 @@
   "notificationError": null,
   "jobs": [
     {
+      "id": "telegram:ingamejob_art/15780",
+      "title": "3D Character Artist (AI-Assisted Production)",
+      "company": "ingamejob_art",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/ingamejob_art/15780",
+      "updated": "2026-12-01T09:23:00+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
+    {
       "id": "telegram:DevZoneGD/4062",
       "title": "# 3D Artist / 3D Generalist (Middle+ / Senior)",
       "company": "devzonegd",
@@ -54,17 +65,6 @@
       "hints": []
     },
     {
-      "id": "telegram:DevZoneGD/4045",
-      "title": "Вакансия: 3D Моделлер (Clothes)",
-      "company": "devzonegd",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/DevZoneGD/4045",
-      "updated": "2026-11-28T12:01:44+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
       "id": "telegram:gamedevjob/5132",
       "title": "# 3D Artist / 3D Generalist (Middle+ / Senior)",
       "company": "gamedevjob",
@@ -77,32 +77,12 @@
       ]
     },
     {
-      "id": "telegram:cgfreelance/20999",
-      "title": "Ищу 3D-моделлера (Hard Surface / GameDev / WebGL) на поток проектов по технике",
-      "company": "cgfreelance",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/20999",
-      "updated": "2026-11-27T01:19:26+00:00",
-      "hints": []
-    },
-    {
       "id": "telegram:Game_Dev_jobs/4061",
       "title": "1) Senior 3D-Аниматор",
       "company": "game_dev_jobs",
       "location": "Условия — в объявлении",
       "url": "https://t.me/Game_Dev_jobs/4061",
       "updated": "2026-11-26T12:12:05+00:00",
-      "hints": [
-        "Стилизация"
-      ]
-    },
-    {
-      "id": "telegram:cgfreelance/20994",
-      "title": "1) Senior 3D-Аниматор",
-      "company": "cgfreelance",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/20994",
-      "updated": "2026-11-26T12:01:21+00:00",
       "hints": [
         "Стилизация"
       ]
@@ -127,17 +107,6 @@
       "updated": "2026-11-26T07:38:28+00:00",
       "hints": [
         "Стилизация"
-      ]
-    },
-    {
-      "id": "telegram:cgfreelance/20989",
-      "title": "Вакансия: 3D-аниматор (Roblox / Blender)",
-      "company": "cgfreelance",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/20989",
-      "updated": "2026-11-25T15:51:14+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
       ]
     },
     {
@@ -186,15 +155,6 @@
       ]
     },
     {
-      "id": "telegram:cg_worker/893",
-      "title": "Ищем 3D Artist / CGI Generalist на проекты",
-      "company": "cg_worker",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cg_worker/893",
-      "updated": "2026-11-16T15:11:08+00:00",
-      "hints": []
-    },
-    {
       "id": "telegram:ingamejob_art/15763",
       "title": "Senior 3D Procedural Environment Artist New IP",
       "company": "ingamejob_art",
@@ -219,17 +179,6 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/ingamejob_art/15761",
       "updated": "2026-11-16T09:55:00+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:ingamejob_art/15760",
-      "title": "Senior 3D Character Artist (Unity Pipeline)",
-      "company": "ingamejob_art",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/ingamejob_art/15760",
-      "updated": "2026-11-16T09:54:24+00:00",
       "hints": [
         "Упоминается удалённая работа"
       ]
@@ -321,6 +270,15 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/cg_worker/878",
       "updated": "2026-09-22T10:06:02+00:00",
+      "hints": []
+    },
+    {
+      "id": "telegram:cg_worker/870",
+      "title": "3D Animator / Generalist",
+      "company": "cg_worker",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/cg_worker/870",
+      "updated": "2026-09-13T10:00:34+00:00",
       "hints": []
     },
     {
@@ -602,6 +560,7 @@
     "telegram:gamedevjob/5132",
     "telegram:DevZoneGD/4045",
     "telegram:works_gamedev/9641",
-    "telegram:DevZoneGD/4062"
+    "telegram:DevZoneGD/4062",
+    "telegram:ingamejob_art/15780"
   ]
 }
