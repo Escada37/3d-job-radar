@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:19:44.842Z",
+  "updatedAt": "2026-12-06T11:50:24.849Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:cgfreelance/21073",
+      "title": "Ищу 3D-моделлеров (удалённо)",
+      "company": "cgfreelance",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/cgfreelance/21073",
+      "updated": "2026-12-06T06:00:18+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:DevZoneGD/4082",
       "title": "Ищем 3D-аниматора с навыками риггинга",
@@ -534,6 +545,7 @@
     "telegram:ingamejob_art/15785",
     "telegram:GameDev_and_Tech_vacancy/2538",
     "telegram:DevZoneGD/4082",
-    "telegram:cgfreelance/21048"
+    "telegram:cgfreelance/21048",
+    "telegram:cgfreelance/21073"
   ]
 }
