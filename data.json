@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:18:20.600Z",
+  "updatedAt": "2026-12-08T04:22:20.003Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -78,15 +78,6 @@
       ]
     },
     {
-      "id": "telegram:GameDev_and_Tech_vacancy/2538",
-      "title": "Вакансия для 3D-художника",
-      "company": "gamedev_and_tech_vacancy",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/GameDev_and_Tech_vacancy/2538",
-      "updated": "2026-12-02T02:44:16+00:00",
-      "hints": []
-    },
-    {
       "id": "telegram:ingamejob_art/15780",
       "title": "3D Character Artist (AI-Assisted Production)",
       "company": "ingamejob_art",
@@ -148,30 +139,6 @@
       "url": "https://t.me/cg_worker/894",
       "updated": "2026-11-23T08:29:31+00:00",
       "hints": []
-    },
-    {
-      "id": "telegram:Game_Dev_jobs/4055",
-      "title": "# 3D Artist / 3D Generalist (Middle+ / Senior)",
-      "company": "game_dev_jobs",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/Game_Dev_jobs/4055",
-      "updated": "2026-11-20T12:23:02+00:00",
-      "hints": [
-        "Стилизация",
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:devjobs/12656",
-      "title": "# 3D Artist / 3D Generalist (Middle+ / Senior)",
-      "company": "devjobs",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/devjobs/12656",
-      "updated": "2026-11-20T09:01:01+00:00",
-      "hints": [
-        "Стилизация",
-        "Упоминается удалённая работа"
-      ]
     },
     {
       "id": "telegram:cg_worker/892",
