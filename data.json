@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:22:20.003Z",
+  "updatedAt": "2026-12-08T18:19:19.533Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -33,34 +33,12 @@
   "notificationError": null,
   "jobs": [
     {
-      "id": "telegram:cgfreelance/21073",
-      "title": "Ищу 3D-моделлеров (удалённо)",
+      "id": "telegram:cgfreelance/21091",
+      "title": "🔹 Риггер и 3D-аниматор персонажей (Blender) ищет проекты",
       "company": "cgfreelance",
       "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/21073",
-      "updated": "2026-12-06T06:00:18+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:DevZoneGD/4082",
-      "title": "Ищем 3D-аниматора с навыками риггинга",
-      "company": "devzonegd",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/DevZoneGD/4082",
-      "updated": "2026-12-04T09:00:02+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:GameDev_and_Tech_vacancy/2545",
-      "title": "Ищем 3D-аниматора с навыками риггинга",
-      "company": "gamedev_and_tech_vacancy",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/GameDev_and_Tech_vacancy/2545",
-      "updated": "2026-12-02T14:18:56+00:00",
+      "url": "https://t.me/cgfreelance/21091",
+      "updated": "2026-12-08T12:50:16+00:00",
       "hints": [
         "Упоминается удалённая работа"
       ]
@@ -87,15 +65,6 @@
       "hints": [
         "Упоминается удалённая работа"
       ]
-    },
-    {
-      "id": "telegram:works_gamedev/9641",
-      "title": "Ищу 3D-моделлера (Hard Surface / GameDev / WebGL) на поток проектов по технике",
-      "company": "works_gamedev",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/works_gamedev/9641",
-      "updated": "2026-11-29T12:33:46+00:00",
-      "hints": []
     },
     {
       "id": "telegram:gamedevjob/5132",
@@ -148,17 +117,6 @@
       "url": "https://t.me/cg_worker/892",
       "updated": "2026-11-15T08:35:23+00:00",
       "hints": []
-    },
-    {
-      "id": "telegram:gamedevjob/5118",
-      "title": "🔥 KAIF GAMES ищет UI/UX дизайнера и 3D моделлеров зданий и окружения.",
-      "company": "gamedevjob",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/gamedevjob/5118",
-      "updated": "2026-11-13T13:47:35+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
     },
     {
       "id": "telegram:cg_worker/889",
@@ -493,6 +451,7 @@
     "telegram:GameDev_and_Tech_vacancy/2538",
     "telegram:DevZoneGD/4082",
     "telegram:cgfreelance/21048",
-    "telegram:cgfreelance/21073"
+    "telegram:cgfreelance/21073",
+    "telegram:cgfreelance/21091"
   ]
 }
