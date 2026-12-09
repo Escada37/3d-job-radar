@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:42:11.306Z",
+  "updatedAt": "2026-12-09T20:53:27.918Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -76,28 +76,6 @@
       "hints": [
         "Стилизация",
         "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:Game_Dev_jobs/4061",
-      "title": "1) Senior 3D-Аниматор",
-      "company": "game_dev_jobs",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/Game_Dev_jobs/4061",
-      "updated": "2026-11-26T12:12:05+00:00",
-      "hints": [
-        "Стилизация"
-      ]
-    },
-    {
-      "id": "telegram:devjobs/12662",
-      "title": "1) Senior 3D-Аниматор",
-      "company": "devjobs",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/devjobs/12662",
-      "updated": "2026-11-26T07:38:28+00:00",
-      "hints": [
-        "Стилизация"
       ]
     },
     {
