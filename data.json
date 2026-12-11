@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:51:12.873Z",
+  "updatedAt": "2026-12-11T23:26:10.574Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,17 +32,6 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
-    {
-      "id": "telegram:cgfreelance/21091",
-      "title": "🔹 Риггер и 3D-аниматор персонажей (Blender) ищет проекты",
-      "company": "cgfreelance",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/21091",
-      "updated": "2026-12-08T12:50:16+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
     {
       "id": "telegram:ingamejob_art/15785",
       "title": "3D Character Artist (Stylized)",
