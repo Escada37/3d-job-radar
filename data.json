@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:26:10.574Z",
+  "updatedAt": "2026-12-12T14:45:53.776Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:rabota_v_gamedeve/10407",
+      "title": "Вакансия: 3D-художник по скинам GTA SA / SA-MP в REVANT RP (КРМП, ПК)",
+      "company": "rabota_v_gamedeve",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/rabota_v_gamedeve/10407",
+      "updated": "2026-12-12T11:00:19+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:ingamejob_art/15785",
       "title": "3D Character Artist (Stylized)",
@@ -408,6 +419,7 @@
     "telegram:DevZoneGD/4082",
     "telegram:cgfreelance/21048",
     "telegram:cgfreelance/21073",
-    "telegram:cgfreelance/21091"
+    "telegram:cgfreelance/21091",
+    "telegram:rabota_v_gamedeve/10407"
   ]
 }
