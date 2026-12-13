@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:57:37.922Z",
+  "updatedAt": "2026-12-13T21:29:24.910Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,30 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:works_gamedev/9681",
+      "title": "Ищем сильного 3D-художника по персонажам, который на ты с ИИ",
+      "company": "works_gamedev",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/works_gamedev/9681",
+      "updated": "2026-12-13T15:56:25+00:00",
+      "hints": [
+        "Стилизация",
+        "Упоминается удалённая работа"
+      ]
+    },
+    {
+      "id": "telegram:cgfreelance/21127",
+      "title": "Ищем сильного 3D-художника по персонажам, который на ты с ИИ",
+      "company": "cgfreelance",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/cgfreelance/21127",
+      "updated": "2026-12-13T06:06:36+00:00",
+      "hints": [
+        "Стилизация",
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:rabota_v_gamedeve/10407",
       "title": "Вакансия: 3D-художник по скинам GTA SA / SA-MP в REVANT RP (КРМП, ПК)",
@@ -420,6 +444,8 @@
     "telegram:cgfreelance/21048",
     "telegram:cgfreelance/21073",
     "telegram:cgfreelance/21091",
-    "telegram:rabota_v_gamedeve/10407"
+    "telegram:rabota_v_gamedeve/10407",
+    "telegram:works_gamedev/9681",
+    "telegram:cgfreelance/21127"
   ]
 }
