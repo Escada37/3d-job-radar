@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:59:17.238Z",
+  "updatedAt": "2026-12-15T12:00:07.298Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:rabota_v_gamedeve/10416",
+      "title": "Вакансия: 3D Car Artist",
+      "company": "rabota_v_gamedeve",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/rabota_v_gamedeve/10416",
+      "updated": "2026-12-15T11:04:25+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:works_gamedev/9681",
       "title": "Ищем сильного 3D-художника по персонажам, который на ты с ИИ",
@@ -446,6 +457,7 @@
     "telegram:cgfreelance/21091",
     "telegram:rabota_v_gamedeve/10407",
     "telegram:works_gamedev/9681",
-    "telegram:cgfreelance/21127"
+    "telegram:cgfreelance/21127",
+    "telegram:rabota_v_gamedeve/10416"
   ]
 }
