@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:00:07.298Z",
+  "updatedAt": "2026-12-16T05:55:44.367Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -33,6 +33,41 @@
   "notificationError": null,
   "jobs": [
     {
+      "id": "telegram:cgfreelance/21157",
+      "title": "Ищем Lead Animator и 3D-аниматоров Middle / Senior на фулл тайм для полнометражного анимационного фильма.",
+      "company": "cgfreelance",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/cgfreelance/21157",
+      "updated": "2026-12-15T19:00:17+00:00",
+      "hints": [
+        "Стилизация"
+      ]
+    },
+    {
+      "id": "telegram:jobs_cg/1287",
+      "title": "3D-аниматор-генералист",
+      "company": "jobs_cg",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/jobs_cg/1287",
+      "updated": "2026-12-15T17:55:34+00:00",
+      "hints": [
+        "Стилизация",
+        "Упоминается удалённая работа"
+      ]
+    },
+    {
+      "id": "telegram:cgfreelance/21155",
+      "title": "3D-аниматор-генералист",
+      "company": "cgfreelance",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/cgfreelance/21155",
+      "updated": "2026-12-15T17:26:17+00:00",
+      "hints": [
+        "Стилизация",
+        "Упоминается удалённая работа"
+      ]
+    },
+    {
       "id": "telegram:rabota_v_gamedeve/10416",
       "title": "Вакансия: 3D Car Artist",
       "company": "rabota_v_gamedeve",
@@ -56,18 +91,6 @@
       ]
     },
     {
-      "id": "telegram:cgfreelance/21127",
-      "title": "Ищем сильного 3D-художника по персонажам, который на ты с ИИ",
-      "company": "cgfreelance",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/21127",
-      "updated": "2026-12-13T06:06:36+00:00",
-      "hints": [
-        "Стилизация",
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
       "id": "telegram:rabota_v_gamedeve/10407",
       "title": "Вакансия: 3D-художник по скинам GTA SA / SA-MP в REVANT RP (КРМП, ПК)",
       "company": "rabota_v_gamedeve",
@@ -75,18 +98,6 @@
       "url": "https://t.me/rabota_v_gamedeve/10407",
       "updated": "2026-12-12T11:00:19+00:00",
       "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:ingamejob_art/15785",
-      "title": "3D Character Artist (Stylized)",
-      "company": "ingamejob_art",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/ingamejob_art/15785",
-      "updated": "2026-12-02T12:19:57+00:00",
-      "hints": [
-        "Стилизация",
         "Упоминается удалённая работа"
       ]
     },
@@ -458,6 +469,9 @@
     "telegram:rabota_v_gamedeve/10407",
     "telegram:works_gamedev/9681",
     "telegram:cgfreelance/21127",
-    "telegram:rabota_v_gamedeve/10416"
+    "telegram:rabota_v_gamedeve/10416",
+    "telegram:cgfreelance/21157",
+    "telegram:jobs_cg/1287",
+    "telegram:cgfreelance/21155"
   ]
 }
