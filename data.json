@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:48:37.337Z",
+  "updatedAt": "2026-12-17T12:59:00.660Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,15 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:ingamejob_art/15808",
+      "title": "Senior 3D Procedural Environment Artist New IP",
+      "company": "ingamejob_art",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/ingamejob_art/15808",
+      "updated": "2026-12-17T11:13:52+00:00",
+      "hints": []
+    },
     {
       "id": "telegram:rabota_v_gamedeve/10422",
       "title": "Вакансия: 3D-художник в Blender (Middle / Middle+)",
@@ -535,6 +544,7 @@
     "telegram:rabota_v_gamedeve/10422",
     "telegram:cg_worker/901",
     "telegram:devjobs/12696",
-    "telegram:works_gamedev/9684"
+    "telegram:works_gamedev/9684",
+    "telegram:ingamejob_art/15808"
   ]
 }
