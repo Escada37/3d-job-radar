@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:31:53.255Z",
+  "updatedAt": "2026-12-18T17:42:50.214Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,15 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:DevZoneGD/4169",
+      "title": "🏠 3D Environment Artist (Unity, PC)",
+      "company": "devzonegd",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/DevZoneGD/4169",
+      "updated": "2026-12-18T10:03:50+00:00",
+      "hints": []
+    },
     {
       "id": "telegram:devjobs/12701",
       "title": "🏠 3D Environment Artist (Unity, PC)",
@@ -113,18 +122,6 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/jobs_cg/1287",
       "updated": "2026-12-15T17:55:34+00:00",
-      "hints": [
-        "Стилизация",
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:cgfreelance/21155",
-      "title": "3D-аниматор-генералист",
-      "company": "cgfreelance",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/cgfreelance/21155",
-      "updated": "2026-12-15T17:26:17+00:00",
       "hints": [
         "Стилизация",
         "Упоминается удалённая работа"
@@ -555,6 +552,7 @@
     "telegram:devjobs/12696",
     "telegram:works_gamedev/9684",
     "telegram:ingamejob_art/15808",
-    "telegram:devjobs/12701"
+    "telegram:devjobs/12701",
+    "telegram:DevZoneGD/4169"
   ]
 }
