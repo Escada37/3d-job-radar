@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:31:47.079Z",
+  "updatedAt": "2026-12-18T09:31:53.255Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,15 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:devjobs/12701",
+      "title": "🏠 3D Environment Artist (Unity, PC)",
+      "company": "devjobs",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/devjobs/12701",
+      "updated": "2026-12-18T08:04:11+00:00",
+      "hints": []
+    },
     {
       "id": "telegram:ingamejob_art/15808",
       "title": "Senior 3D Procedural Environment Artist New IP",
@@ -545,6 +554,7 @@
     "telegram:cg_worker/901",
     "telegram:devjobs/12696",
     "telegram:works_gamedev/9684",
-    "telegram:ingamejob_art/15808"
+    "telegram:ingamejob_art/15808",
+    "telegram:devjobs/12701"
   ]
 }
