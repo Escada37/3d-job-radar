@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:00:04.194Z",
+  "updatedAt": "2026-12-19T17:00:49.143Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,15 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:works_gamedev/9689",
+      "title": "🏠 3D Environment Artist (Unity, PC)",
+      "company": "works_gamedev",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/works_gamedev/9689",
+      "updated": "2026-12-19T14:57:32+00:00",
+      "hints": []
+    },
     {
       "id": "telegram:DevZoneGD/4169",
       "title": "🏠 3D Environment Artist (Unity, PC)",
@@ -554,6 +563,7 @@
     "telegram:works_gamedev/9684",
     "telegram:ingamejob_art/15808",
     "telegram:devjobs/12701",
-    "telegram:DevZoneGD/4169"
+    "telegram:DevZoneGD/4169",
+    "telegram:works_gamedev/9689"
   ]
 }
