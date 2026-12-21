@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:12:01.712Z",
+  "updatedAt": "2026-12-21T22:38:17.739Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -226,17 +226,6 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/jobs_cg/1269",
       "updated": "2026-11-11T09:10:04+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:jobs_cg/1268",
-      "title": "🎬 3D Animator (Blender)",
-      "company": "jobs_cg",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/jobs_cg/1268",
-      "updated": "2026-11-09T06:21:35+00:00",
       "hints": [
         "Упоминается удалённая работа"
       ]
