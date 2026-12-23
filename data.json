@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:57:40.384Z",
+  "updatedAt": "2026-12-23T13:44:34.934Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:DevZoneGD/4210",
+      "title": "Вакансия: 3D художник",
+      "company": "devzonegd",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/DevZoneGD/4210",
+      "updated": "2026-12-23T11:59:57+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:works_gamedev/9702",
       "title": "Вакансия: 3D Environment (Landscape) Artist",
@@ -175,17 +186,6 @@
       "location": "Условия — в объявлении",
       "url": "https://t.me/devjobs/12696",
       "updated": "2026-12-16T07:20:13+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
-    },
-    {
-      "id": "telegram:works_gamedev/9684",
-      "title": "Вакансия: 3D Car Artist",
-      "company": "works_gamedev",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/works_gamedev/9684",
-      "updated": "2026-12-16T06:13:09+00:00",
       "hints": [
         "Упоминается удалённая работа"
       ]
@@ -581,6 +581,7 @@
     "telegram:rabota_v_gamedeve/10437",
     "telegram:rabota_v_gamedeve/10436",
     "telegram:rabota_v_gamedeve/10433",
-    "telegram:young_gamedev/1378"
+    "telegram:young_gamedev/1378",
+    "telegram:DevZoneGD/4210"
   ]
 }
