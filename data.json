@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:17:15.084Z",
+  "updatedAt": "2026-12-24T18:42:53.764Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:DevZoneGD/4216",
+      "title": "Вакансия: 3D Environment (Landscape) Artist",
+      "company": "devzonegd",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/DevZoneGD/4216",
+      "updated": "2026-12-24T12:05:14+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:DevZoneGD/4210",
       "title": "Вакансия: 3D художник",
@@ -155,17 +166,6 @@
       "url": "https://t.me/ingamejob_art/15808",
       "updated": "2026-12-17T11:13:52+00:00",
       "hints": []
-    },
-    {
-      "id": "telegram:rabota_v_gamedeve/10422",
-      "title": "Вакансия: 3D-художник в Blender (Middle / Middle+)",
-      "company": "rabota_v_gamedeve",
-      "location": "Условия — в объявлении",
-      "url": "https://t.me/rabota_v_gamedeve/10422",
-      "updated": "2026-12-16T13:00:16+00:00",
-      "hints": [
-        "Упоминается удалённая работа"
-      ]
     },
     {
       "id": "telegram:cg_worker/901",
@@ -570,6 +570,7 @@
     "telegram:rabota_v_gamedeve/10436",
     "telegram:rabota_v_gamedeve/10433",
     "telegram:young_gamedev/1378",
-    "telegram:DevZoneGD/4210"
+    "telegram:DevZoneGD/4210",
+    "telegram:DevZoneGD/4216"
   ]
 }
