@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:39:31.907Z",
+  "updatedAt": "2026-12-26T21:47:17.085Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -30,8 +30,19 @@
     "gamedev_vakansii"
   ],
   "errors": [],
-  "notificationError": "Не удалось отправить уведомление. Проверьте секреты и журнал запуска.",
+  "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:rabota_v_gamedeve/10450",
+      "title": "Инди вакансия: Godot программисты, 3D моделеры, Level Designer, аниматоры",
+      "company": "rabota_v_gamedeve",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/rabota_v_gamedeve/10450",
+      "updated": "2026-12-26T18:00:19+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:rabota_v_gamedeve/10448",
       "title": "✅ 3D Animator (Blender/Maya) - анимации героя от первого лица, NPC и противников от третьего лица, динамические пропсы, риггинг и скиннинг.",
@@ -583,6 +594,8 @@
     "telegram:young_gamedev/1378",
     "telegram:DevZoneGD/4210",
     "telegram:DevZoneGD/4216",
-    "telegram:rabota_v_gamedeve/10448"
+    "telegram:rabota_v_gamedeve/10448",
+    "telegram:rabota_v_gamedeve/10450",
+    "telegram:GameDev_and_Tech_vacancy/2647"
   ]
 }
