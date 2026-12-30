@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:18:34.693Z",
+  "updatedAt": "2026-12-30T16:58:55.979Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:rabota_v_gamedeve/10461",
+      "title": "Вакансия для 3D-художника",
+      "company": "rabota_v_gamedeve",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/rabota_v_gamedeve/10461",
+      "updated": "2026-12-30T10:00:20+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:ingamejob_art/15833",
       "title": "👑 Top roles: Game Designer, Animator, Unity Developer, 3D Artist, UI/UX",
@@ -582,6 +593,7 @@
     "telegram:ingamejob_art/15829",
     "telegram:cgfreelance/21238",
     "telegram:ingamejob_art/15833",
-    "telegram:works_gamedev/9714"
+    "telegram:works_gamedev/9714",
+    "telegram:rabota_v_gamedeve/10461"
   ]
 }
