@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:36:43.877Z",
+  "updatedAt": "2026-12-31T06:15:37.593Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:ingamejob_art/15837",
+      "title": "🚀 3D-генералист / персонажный аниматор 🚀",
+      "company": "ingamejob_art",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/ingamejob_art/15837",
+      "updated": "2026-12-31T06:11:50+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:rabota_v_gamedeve/10461",
       "title": "Вакансия для 3D-художника",
@@ -594,6 +605,7 @@
     "telegram:cgfreelance/21238",
     "telegram:ingamejob_art/15833",
     "telegram:works_gamedev/9714",
-    "telegram:rabota_v_gamedeve/10461"
+    "telegram:rabota_v_gamedeve/10461",
+    "telegram:ingamejob_art/15837"
   ]
 }
