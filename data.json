@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:39:01.416Z",
+  "updatedAt": "2027-01-02T19:59:10.696Z",
   "initialized": true,
   "sources": [
     "artisthh",
@@ -32,6 +32,17 @@
   "errors": [],
   "notificationError": null,
   "jobs": [
+    {
+      "id": "telegram:DevZoneGD/4262",
+      "title": "Вакансия для 3D-художника",
+      "company": "devzonegd",
+      "location": "Условия — в объявлении",
+      "url": "https://t.me/DevZoneGD/4262",
+      "updated": "2027-01-02T14:02:09+00:00",
+      "hints": [
+        "Упоминается удалённая работа"
+      ]
+    },
     {
       "id": "telegram:ingamejob_art/15837",
       "title": "🚀 3D-генералист / персонажный аниматор 🚀",
@@ -595,6 +606,7 @@
     "telegram:ingamejob_art/15833",
     "telegram:works_gamedev/9714",
     "telegram:rabota_v_gamedeve/10461",
-    "telegram:ingamejob_art/15837"
+    "telegram:ingamejob_art/15837",
+    "telegram:DevZoneGD/4262"
   ]
 }
